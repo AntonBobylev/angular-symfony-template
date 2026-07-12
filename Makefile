@@ -59,7 +59,7 @@ front-init:
 .PHONY: front-clear
 front-clear:
 	@echo "Cleaning frontend artifacts..."
-	@$(COMPOSE_EXEC) node rm -rf ./node_modules ./.angular ./build ../public/app
+	@$(COMPOSE_EXEC) node rm -rf ./node_modules ./.angular ./dist
 
 .PHONY: front-reinit
 front-reinit: front-clear front-init
@@ -67,8 +67,8 @@ front-reinit: front-clear front-init
 .PHONY: front-build
 front-build:
 	@echo "Building Angular application..."
-	@$(COMPOSE_EXEC) node npm run build
-	@echo "Frontend build deployed to public/app!"
+	@$(COMPOSE_EXEC) node ng build --output-path=../public/frontend
+	@echo "Frontend build deployed to public/frontend!"
 
 .PHONY: front-dev
 front-dev:

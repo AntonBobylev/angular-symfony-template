@@ -14,13 +14,14 @@ services:
             - angular_symfony_template
 
     node:
-        image: node:26-alpine
+        build:
+            context: ..
+            dockerfile: ./docker/node/Dockerfile
         container_name: angular_symfony_template_node
         restart: always
-        working_dir: /var/www/project
+        # Монтируем весь проект, но Dockerfile сам зайдет в подпапку frontend
         volumes:
-            - ../.:/var/www/project
-        command: sh -c "tail -f /dev/null"
+            - ../:/var/www/project
         ports:
             - ${NODE_PORT:-4200}:4200
         networks:
