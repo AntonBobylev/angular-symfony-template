@@ -19,7 +19,6 @@ services:
             dockerfile: ./docker/node/Dockerfile
         container_name: angular_symfony_template_node
         restart: always
-        # Монтируем весь проект, но Dockerfile сам зайдет в подпапку frontend
         volumes:
             - ../:/var/www/project
         ports:
