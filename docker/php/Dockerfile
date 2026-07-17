@@ -15,7 +15,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     unzip \
     libicu-dev \
     libzip-dev \
-    && docker-php-ext-install intl opcache pdo pdo_mysql zip \
+    && docker-php-ext-install intl zip \
     && rm -rf /var/lib/apt/lists/*
 
 RUN curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
