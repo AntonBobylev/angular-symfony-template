@@ -2,7 +2,7 @@
 
 A modern, production-ready, and resilient full-stack development environment wrapped completely in Docker. This skeleton brings Angular and Symfony together under a single unified port using Nginx as a reverse proxy.
 
-Feel free to fork this repository, download it, or use it as a base for your own projects. It is completely open-source and free to use! (If you find it helpful, dropping a ⭐ on GitHub would be highly appreciated!).
+Feel free to fork this repository, download it, or use it as a base for your own projects. It is completely open-source and free to use! (If you find it helpful, dropping a star on GitHub would be highly appreciated!).
 
 ## Key Features
 
@@ -24,7 +24,7 @@ Once the containers are up, the project is structured as follows:
 
 ---
 
-## 🛠️ Quick Start & Commands
+## Quick Start & Commands
 
 The project includes a robust `Makefile` to handle all Docker operations smoothly.
 
